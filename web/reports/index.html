@@ -16,7 +16,7 @@
         <link rel="prev" href="../daily-care/">
       
       
-        <link rel="next" href="../account/">
+        <link rel="next" href="../milestones/">
       
       
         
@@ -486,6 +486,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#reports-in-action" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reports in action
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#report-families" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -519,6 +530,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#developmental-achievements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Developmental achievements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pdf-reports" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -527,12 +549,57 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="PDF reports">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#inside-an-exported-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inside an exported report
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../milestones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developmental milestones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -850,6 +917,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#reports-in-action" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reports in action
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#report-families" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -883,6 +961,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#developmental-achievements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Developmental achievements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pdf-reports" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -890,6 +979,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="PDF reports">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#inside-an-exported-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inside an exported report
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -917,6 +1023,10 @@
 <p>Open <strong>Reports</strong>, select the child and date range, then choose a report. Access
 depends on the relevant record permissions. A chart summarizes recorded data;
 an empty period does not prove no care occurred.</p>
+<h2 id="reports-in-action">Reports in action<a class="headerlink" href="#reports-in-action" title="Permanent link">&para;</a></h2>
+<p>These examples use fictional records for Robin Demo. They show the current
+implementation, not a mockup or a child's real health history.</p>
+<p><img alt="PDF report ready in the web workspace" src="../../assets/screenshots/web-pdf-ready.jpg" /></p>
 <h2 id="report-families">Report families<a class="headerlink" href="#report-families" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -975,11 +1085,18 @@ Same-day values take priority; nearby measurements can be paired within an
 inclusive five-day window before or after. It does not fabricate a daily
 measurement series, overwrite manual BMI, or persist calculated estimates as
 new manual records.</p>
+<p><img alt="BMI controls, period and reference settings" src="../../assets/screenshots/web-bmi-who.jpg" /></p>
+<p><img alt="Calculated BMI with WHO percentile curves" src="../../assets/screenshots/web-bmi-who-chart.jpg" /></p>
 <h2 id="food-summaries">Food summaries<a class="headerlink" href="#food-summaries" title="Permanent link">&para;</a></h2>
 <p>Review meal frequency, recorded ratings and quantities. Weight and volume totals
 are separate. Unrated foods do not receive a zero rating, and quantities with
 unknown units are not added to known-unit food totals. Rankings summarize
 recorded observations, not nutritional adequacy or guaranteed consumption.</p>
+<p><img alt="Food summary with separate quantities and caregiver ratings" src="../../assets/screenshots/web-food-summary.jpg" /></p>
+<h2 id="developmental-achievements">Developmental achievements<a class="headerlink" href="#developmental-achievements" title="Permanent link">&para;</a></h2>
+<p>Reports also show achieved milestones with their actual observation date,
+reference source and expected date. See the <a href="../milestones/">milestone guide</a>.</p>
+<p><img alt="Dated milestone achievements and reference sources" src="../../assets/screenshots/web-milestone-achievements.jpg" /></p>
 <h2 id="pdf-reports">PDF reports<a class="headerlink" href="#pdf-reports" title="Permanent link">&para;</a></h2>
 <p>Request a report for the child and period, then wait for background generation
 and download the result when ready. Generation needs the configured worker
@@ -988,6 +1105,25 @@ is running. New reports can include narrative summaries, food information and
 milestone achievement dates/sources.</p>
 <p><strong>What improved:</strong> dedicated charts in the new workspace, integrated reference
 curves, explicit units and shareable reports instead of isolated dashboard cards.</p>
+<h3 id="inside-an-exported-report">Inside an exported report<a class="headerlink" href="#inside-an-exported-report" title="Permanent link">&para;</a></h3>
+<p>Choose <strong>7, 30 or 90 days</strong>, an end date and the PDF language. The generated
+report combines a period overview with the topics for which usable records
+exist: growth, care patterns, foods and developmental achievements. It does not
+fill gaps with invented care events. Growth pages can include WHO reference
+curves; food pages keep weight and volume separate; milestone details retain
+the observation date and source.</p>
+<p><a href="../../assets/reports/synthetic-care-report.pdf">Open the complete fictional example PDF</a>.
+This is a six-page report produced by the application's current PDF renderer.
+For this documentation preview, generation was invoked locally against the
+isolated fixture database; it does not validate production queue delivery.</p>
+<p><strong>Period overview</strong></p>
+<p><img alt="PDF overview and recorded feeding quantities" src="../../assets/reports/pdf-overview.png" width="600" /></p>
+<p><strong>Growth references</strong></p>
+<p><img alt="PDF weight chart with WHO reference percentiles" src="../../assets/reports/pdf-growth.png" width="600" /></p>
+<p><strong>Calculated BMI and developmental milestones</strong></p>
+<p><img alt="PDF BMI and milestone summary" src="../../assets/reports/pdf-bmi-milestones.png" width="600" /></p>
+<p><strong>Milestone dates, sources and food detail</strong></p>
+<p><img alt="PDF achievement details and food summaries" src="../../assets/reports/pdf-food-milestones.png" width="600" /></p>
 
 
 
