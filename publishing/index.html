@@ -879,15 +879,14 @@ subpath, or use the URL printed by MkDocs. Output goes to <code>documentation/si
 Only <code>documentation/docs/</code> is included as content; local environment files and
 the existing issue draft outside that directory are not site inputs.</p>
 <h2 id="deploy-the-project-site-when-ready">Deploy the project site when ready<a class="headerlink" href="#deploy-the-project-site-when-ready" title="Permanent link">&para;</a></h2>
-<p>The configured target is <code>https://jairomr.github.io/babybuddy/</code>. This is the
-intended URL, not a claim that the site is already live. Confirm <code>origin</code> points
+<p>The configured target is <code>https://jairomr.github.io/babybuddy/</code>. The site was published and its home page, app guide, units guide and overview
+image returned HTTP 200 on 2026-12-01. Confirm <code>origin</code> points
 to <code>jairomr/babybuddy</code> and review the built site before deploying.</p>
 <pre><code class="language-sh">uv run mkdocs gh-deploy --strict --config-file documentation/mkdocs.yml --remote-name origin --remote-branch gh-pages
 </code></pre>
 <p>This command publishes generated files to <code>gh-pages</code>. Configure repository
 <strong>Settings → Pages</strong> to serve that branch's root. It updates that branch's site,
-so confirm it is the intended documentation destination. No deployment command
-was run as part of creating this guide.</p>
+so confirm it is the intended documentation destination. The initial publication used this command on 2026-12-01.</p>
 <p>For a separate <code>jairomr.github.io</code> repository or another path, change <code>site_url</code>
 and choose the corresponding destination before publishing. Do not assume the
 project-site command should overwrite the account's root website.</p>
